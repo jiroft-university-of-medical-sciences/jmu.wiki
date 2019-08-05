@@ -1,0 +1,14 @@
+Seyedi, F, Farsinejad, A, Moshrefi, M, .... In vitro evaluation of different protocols for the induction of mesenchymal stem cells to insulin-producing cells. In Vitro Cellular & …. Springer; 2015;
+Seyedi, F, Farsinejad, A, .... Suspension culture alters insulin secretion in induced human umbilical cord matrix-derived mesenchymal cells. Cell Journal …. ncbi.nlm.nih.gov; 2016;
+Vojdani, Z, Dehghani, F, Seyedi, F, NOURAFSHAN, A, .... Quantitative study of the effects of morphine on the mouse spleen and inguinal lymph node. researchgate.net; 2010;
+Soltani, SD, Babaee, A, Shojaei, M, Salehinejad, P, .... Different effects of energy dependent irradiation of red and green lights on proliferation of human umbilical cord matrix-derived mesenchymal cells. Lasers in medical …. Springer; 2016;
+Bagheri-Hosseinabadi, Z, Mesbah-Namin, SA, .... Fibrin scaffold could promote survival of the human adipose-derived stem cells during differentiation into cardiomyocyte-like cells. Cell and tissue …. Springer; 2018;
+Seyedi, F, Farsinejad, A, Nematollahi-Mahani, SN. Fibrin scaffold enhances function of insulin producing cells differentiated from human umbilical cord matrix-derived stem cells. Tissue and Cell. Elsevier; 2017;
+Esmaeelpour, M Monazam, Shoja, E, Zakeriyan, SA, .... Assessment risk of heavy metals in particulate matter smaller than 10 microns on Tehran's Kahrizak compost Complex worker in winter 2016.
+Vojdani, Z, Dehghani, F, Noorafshan, A, Seyedi, F, .... Stereological study of the morphine on the spleen. Toxicology Letters. infona.pl; 2006;
+Kamani, M, Mhabadi, JA, Atlasi, MA, .... Protective Effect of Alcoholic Extract of Garden Cress Seeds on the Histopathological Changes of the Ventral Prostate in Streptozotocin Diabetic Rats.. International Journal …. intjmorphol.com; 2017;
+Kamani, M, Mhabadi, JA, Atlasi, MA, Seyedi, F, .... Efecto Protectivo de Extracto Alcohَlico de Garden Cress Seeds en los Cambios Histopatolَgicos de la Prَstata Ventral en Ratas Diabéticas por …. International Journal …. scielo.conicyt.cl; 2017;
+Shahabi-Rabori, MA, Eftekhar-Vaghefi, SH, .... Assessment of the match of Anthropometric Dimension with Classroom chairs and‎ Determination of the Standard Classroom chairs Dimensions in Students of 3th and …. Iran Occupational …. ioh.iums.ac.ir; 2018;
+Khatami, M, Varma, RS, Heydari, M, .... Copper Oxide Nanoparticles Greener Synthesis Using Tea and its Antifungal Efficiency on Fusarium solani. Geomicrobiology …. Taylor & Francis; 2019;
+Jamshidinavid, B, Azizmanesh, Z, Nesari, T, Seyedi, F. Considering Factors Effective on the Consumption of Luxury Goods (Case study: Ilam City). irjabs.com; 2013;
+Dusmukhametava, A, Seyedi, FS. Fِrskolan som barnens plats eller plats fِr barnen: Pedagogiska lنromiljِer som skapas av barnen, pedagoger och fysisk miljِ. diva-portal.org; 2017;
